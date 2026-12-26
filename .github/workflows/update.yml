@@ -31,7 +31,6 @@ jobs:
             "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt"
             "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Https.txt"
             "https://proxyspace.pro/http.txt"
-            "https://raw.githubusercontent.com/SoliSpirit/proxy-list/main/https.txt"
             "https://raw.githubusercontent.com/ObcbO/getproxy/master/file/http.txt"
             "https://www.flashproxy.com/api/proxies/txt?protocol=http&limit=1000"
             "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt"
